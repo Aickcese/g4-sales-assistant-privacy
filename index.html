@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="G4 Sales Assistant 公司試用版的資料使用、分享、保存與刪除方式。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>G4 Sales Assistant 隱私權政策</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f3f7f7; --surface: #fff; --text: #132a2a; --muted: #496060; --line: #d4e2e2; --accent: #076468; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101a1b; --surface: #182527; --text: #edf5f4; --muted: #bacdcb; --line: #334747; --accent: #90dddd; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+    main { box-sizing: border-box; max-width: 51rem; margin: clamp(1rem, 5vw, 4rem) auto; padding: 0 clamp(.75rem, 4vw, 1.5rem); }
+    article { background: var(--surface); border: 1px solid var(--line); border-radius: 1rem; padding: clamp(1.15rem, 5vw, 3.5rem); overflow-wrap: anywhere; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 1.1rem; }
+    h1, h2 { line-height: 1.35; text-wrap: balance; }
+    h1 { font-size: clamp(1.75rem, 5vw, 2.55rem); margin: 0 0 .6rem; letter-spacing: -.025em; }
+    h2 { font-size: 1.25rem; margin: 1.9rem 0 .55rem; }
+    p { margin: .6rem 0; }
+    ul { padding-inline-start: 1.45rem; }
+    li + li { margin-top: .55rem; }
+    .meta { color: var(--muted); font-size: .925rem; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media print {
+      :root { color-scheme: light; --bg: #fff; --surface: #fff; --text: #111; --muted: #333; --line: #bbb; --accent: #134e52; }
+      main { max-width: none; margin: 0; padding: 0; }
+      article { padding: 0; border: 0; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <h1>G4 Sales Assistant 隱私權政策</h1>
+        <p class="meta">適用版本為 1.0.0.6（公司試用版）｜更新日期 <time datetime="2026-12-01">2026 年 12 月 1 日</time></p>
+        <p>G4 Sales Assistant 是碁仕科技公司內部的業務案件工作區。擴充功能整合公司 Gmail 郵件與 Lead-Go 案件，供使用者查閱及回覆案件郵件、管理待辦、整理聯繫紀錄及提交案件歷程。</p>
+      </header>
+
+      <section id="collection">
+        <h2>處理的資料</h2>
+        <ul>
+          <li><strong>帳號與聯絡資料。</strong>處理已授權的公司 Gmail 地址、Lead-Go 中顯示的登入身分及業務歸屬，以及案件或郵件中的聯絡人姓名、公司、Email、電話。使用者可另行保存案件關聯人及簽名。</li>
+          <li><strong>Gmail 郵件。</strong>連線後可依案件或指定條件搜尋郵件。查看郵件時可讀取正文、收發資訊、附件及圖片。啟用新郵件檢查時，擴充功能定期向 Gmail 查詢新郵件的郵件與討論串 ID、收發地址、主旨及時間，並在本機比對案件。草稿包含使用者撰寫的內容、收件資料及選擇嵌入的圖片。</li>
+          <li><strong>Lead-Go 頁面與案件。</strong>啟用 Lead-Go 整合後，擴充功能辨識目前的 Lead-Go 分頁，核對登入身分和本人案件歸屬，再讀取工作所需的可見欄位，包括案件編號、聯絡資料、需求、狀態及專案歷程。在本機保存案件摘要與最近查看時間，供 Today 顯示最近案件。分頁資訊用於辨識來源及恢復連動。</li>
+          <li><strong>操作狀態與授權資訊。</strong>暫存已開啟的郵件、展開狀態與捲動位置，用於恢復閱讀畫面。Chrome Identity 負責 Gmail OAuth 授權及憑證快取。擴充功能使用短期 Access Token 呼叫 Gmail API。加密匯出及還原使用使用者輸入的備份密碼，在本機進行。</li>
+        </ul>
+      </section>
+
+      <section id="sharing">
+        <h2>資料傳輸與接收方</h2>
+        <ul>
+          <li><strong>Google。</strong>Chrome Identity 向 Google 請求 Gmail 授權。擴充功能透過 HTTPS 向 Gmail API 驗證帳號、查詢或讀取郵件。查詢可能包含從案件帶入的聯絡地址、公司名稱、品牌或使用者指定的字詞。經使用者確認寄送或回覆後，郵件內容、收件地址與所選附件交由 Gmail 寄給指定收件人。使用 Gmail 網頁備用功能時，選用的搜尋條件或撰寫欄位會傳給 Gmail 網頁。</li>
+          <li><strong>公司 Lead-Go。</strong>查詢、導覽及 LOG 登錄使用已登入的 Lead-Go 頁面。使用者啟用相關功能並確認送出時，擴充功能把所選的案件歷程文字交給 Lead-Go 原有表單提交。已送出的資料依公司的 Lead-Go 存取權限及保留方式管理。</li>
+          <li><strong>外部圖片與連結。</strong>郵件外部圖片預設不載入。使用者確認載入時，Chrome 會連向寄件方指定的主機，可能讓該主機得知 IP 位址、請求時間及圖片網址中的識別參數。擴充功能僅請求 HTTPS 圖片，拒絕重新導向，且不附送 Cookie、Gmail 憑證或來源頁網址。圖片主機須允許跨來源讀取。預覽與下載重用已取得的本機圖片。主動開啟郵件或案件中的 HTTPS 連結時，瀏覽器進入外部網站，目的站依其政策處理訪問資料。</li>
+          <li><strong>使用者控制的匯出。</strong>使用者可以下載加密備份、下載附件或複製文字。後續傳送或儲存這些副本的目的地由使用者決定。</li>
+        </ul>
+        <p>這個版本沒有開發者資料中繼服務、遙測、廣告追蹤或外部 AI 服務。使用者資料用於上述業務工作區功能。擴充功能不出售使用者資料，也不將資料用於廣告、信用評估或貸款。</p>
+      </section>
+
+      <section id="storage">
+        <h2>保存與安全</h2>
+        <p>Chrome 擴充功能本機儲存保存帳號識別、已同步案件的摘要、關聯人、郵件關聯及聯繫紀錄、新郵件通知所需的中繼資料、草稿與內嵌圖片、簽名、範本、決策、待辦、LOG 草稿與待核對提交、操作偏好。案件與郵件工作資料主要按 Gmail 帳號與案件分開，一般外觀及視窗偏好可由同一 Chrome 設定檔共用。一般本機資料由 Chrome 設定檔保存，擴充功能沒有另加應用層加密。</p>
+        <p>收到的完整郵件正文、原附件及一般待寄附件由工作階段按需要處理，並未建立永久收件郵件封存。使用者寫入草稿或案件紀錄的內容及自行下載的檔案可持續存在。擴充功能不把 Gmail Access Token 寫入其本機資料或備份，也不讀取 Google 或 Lead-Go 登入密碼。Chrome 管理 OAuth 憑證快取。使用者主動下載的完整備份以備份密碼衍生的金鑰採 AES-256-GCM 加密，存到使用者選擇的位置。</p>
+        <p>本機資料依各項功能使用，通常保留至使用者刪除、清除擴充功能資料或解除安裝。暫存資料隨相關工作階段結束釋放。自行下載的檔案、Google Gmail 和 Lead-Go 上原有或已送出的內容有各自的保存方式。</p>
+      </section>
+
+      <section id="controls">
+        <h2>管理及刪除資料</h2>
+        <ul>
+          <li>在 Settings 的「Gmail 帳號與權限」可中斷 Gmail 工作區連線。中斷連線會保留已保存的本機資料。如欲撤銷 Google 端授權，可使用 <a href="https://myaccount.google.com/connections">Google 帳戶的第三方連線管理</a>。</li>
+          <li>在 Settings 可停用 Lead-Go 整合、關閉 LOG 提交權限及停止定期檢查新郵件。可在擴充功能內刪除支援刪除的草稿、紀錄與範本，或在 Settings 的「進階設定 → 隱私權與本機資料」使用清除本帳號工作區的功能。清除工作區後，獨立保存的範本、LOG 草稿、待核對紀錄和操作偏好仍會保留。解除安裝可移除該 Chrome 設定檔中的擴充功能資料。已匯出的檔案須自行刪除，Gmail 或 Lead-Go 上的資料須在相應服務管理。</li>
+        </ul>
+      </section>
+
+      <section id="limited-use">
+        <h2>Google 使用者資料的有限使用</h2>
+        <p>本擴充功能對於經由 Google APIs 取得之資訊的使用與傳輸，遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>、<a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace 使用者資料與開發者政策</a>及 <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store 使用者資料政策</a>的有限使用要求。</p>
+      </section>
+
+      <section id="contact">
+        <h2>聯絡方式</h2>
+        <p>如對本擴充功能的資料處理有疑問，或需要協助查詢、更正或刪除資料，請透過碁仕科技股份有限公司的 <a href="https://www.g4.com.tw/contact/">官方聯絡管道</a>聯繫，並註明「G4 Sales Assistant 隱私權」。聯繫時請避免附上 OAuth 憑證、備份密碼或非必要的郵件內容。</p>
+        <p>若此政策頁由 GitHub Pages 提供，GitHub 作為頁面主機可能依其 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">隱私權聲明</a>處理一般網站連線資訊。這個政策頁沒有分析腳本和表單，也不接收擴充功能的 Gmail 或 Lead-Go 資料。</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
